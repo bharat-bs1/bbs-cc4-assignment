@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Search Your Favorite Movie</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body>
+
+    <div class="max-w-sm mx-auto mt-12">
+        <div class="flex space-x-2 mb-4">
+            <!-- Input Field -->
+            <input 
+                type="text" 
+                id="movieInput"
+                placeholder="Search Movie..." 
+                class="px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500"
+            />
+
+            <!-- Search Button -->
+            <button onclick="getMovie();" 
+                    class="px-6 py-3 bg-blue-600 text-white rounded-md 
+                            hover:bg-blue-700 
+                            active:bg-blue-800 active:opacity-80 
+                            transition duration-200 ease-in-out">
+                Search
+            </button>
+            <button 
+                onclick="clearAll()"
+                class="flex-1 px-4 py-2 bg-gray-500 text-white rounded-md hover:bg-gray-600 active:bg-gray-700 active:opacity-80 transition duration-200 ease-in-out"
+            >
+                Clear
+            </button>
+        </div>
+        <p id="errorMsg" class="mt-4 text-red-600 text-sm hidden">
+                No results found!
+            </p>
+        <!-- <div class="flex gap-3">
+            <input id="movieInput" type="text" placeholder="Enter Movie"
+            class="py-3 border border-neutral-300 px-3 rounded-xl focus:ring-2 focus:ring-neutral-200 focus:outline-none mt-3 focus:border-neutral-600 w-full">
+            
+            <button onclick="getMovie();" class="bg-black w-full px-8 py-3 rounded-xl text-white mt-3">Search</button>
+        </div> -->
+        <img src="" alt="" id="poster" class="rounded-3xl">
+        <h1 class="text-xl font-bold mt-3" id="title"></h1>
+        <p class="" id="desc"></p>
+    </div>
+
+
+
+    <script src="./app.js"></script>
+
+
+
+</body>
+
+</html>
